@@ -74,10 +74,6 @@
         "dropTrainerLevel": 1
     },
     {
-        "id": "CURRENCY_VALUES",
-        "name": "Currency Values"
-    },
-    {
         "id": "DRAGON_SCALE",
         "name": "Dragon Scale",
         "category": {
@@ -89,303 +85,6 @@
             "id": "EVOLUTION_REQUIREMENT"
         },
         "dropTrainerLevel": 10
-    },
-    {
-        "id": "ENHANCED_CURRENCY",
-        "name": "Enhanced Currency",
-        "category": {
-            "name": "Enhanced Currency",
-            "id": "ENHANCED_CURRENCY"
-        },
-        "type": {
-            "name": "Enhanced Currency",
-            "id": "ENHANCED_CURRENCY"
-        },
-        "dropTrainerLevel": 1
-    },
-    {
-        "id": "ENHANCED_CURRENCY_200",
-        "name": "Enhanced Currency 200"
-    },
-    {
-        "id": "ENHANCED_CURRENCY_600",
-        "name": "Enhanced Currency 600"
-    },
-    {
-        "id": "ENHANCED_CURRENCY_HOLDER",
-        "name": "Enhanced Currency Holder",
-        "category": {
-            "name": "Enhanced Currency Holder",
-            "id": "ENHANCED_CURRENCY_HOLDER"
-        },
-        "type": {
-            "name": "Enhanced Currency Holder",
-            "id": "ENHANCED_CURRENCY_HOLDER"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_GO_FEST_01",
-        "name": "Event Pass Point Go Fest 01",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_GO_FEST_02",
-        "name": "Event Pass Point Go Fest 02",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_GO_TOUR_01",
-        "name": "Event Pass Point Go Tour 01",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_GO_TOUR_02",
-        "name": "Event Pass Point Go Tour 02",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_GO_WILD_AREA_01",
-        "name": "Event Pass Point Go Wild Area 01",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_01",
-        "name": "Event Pass Point Live Ops 01",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_02",
-        "name": "Event Pass Point Live Ops 02",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_03",
-        "name": "Event Pass Point Live Ops 03",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_04",
-        "name": "Event Pass Point Live Ops 04",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_05",
-        "name": "Event Pass Point Live Ops 05",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_06",
-        "name": "Event Pass Point Live Ops 06",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_07",
-        "name": "Event Pass Point Live Ops 07",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_08",
-        "name": "Event Pass Point Live Ops 08",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_09",
-        "name": "Event Pass Point Live Ops 09",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_LIVE_OPS_10",
-        "name": "Event Pass Point Live Ops 10",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_MONTHLY_01",
-        "name": "Event Pass Point Monthly 01",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_MONTHLY_02",
-        "name": "Event Pass Point Monthly 02",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_PASS_POINT_MONTHLY_03",
-        "name": "Event Pass Point Monthly 03",
-        "category": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        },
-        "type": {
-            "name": "Event Pass Point",
-            "id": "EVENT_PASS_POINT"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_02",
-        "name": "Event Ticket 02",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_02_TO_GIFT",
-        "name": "Event Ticket 02 To Gift",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_03",
-        "name": "Event Ticket 03",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_03_TO_GIFT",
-        "name": "Event Ticket 03 To Gift",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
     },
     {
         "id": "EVENT_TICKET_04",
@@ -604,210 +303,6 @@
         }
     },
     {
-        "id": "EVENT_TICKET_S23_2026_01",
-        "name": "Event Ticket S23 2026 01",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_01_TO_GIFT",
-        "name": "Event Ticket S23 2026 01 To Gift",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_02",
-        "name": "Event Ticket S23 2026 02",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_02_TO_GIFT",
-        "name": "Event Ticket S23 2026 02 To Gift",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_03",
-        "name": "Event Ticket S23 2026 03",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_04",
-        "name": "Event Ticket S23 2026 04",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_04_TO_GIFT",
-        "name": "Event Ticket S23 2026 04 To Gift",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_06",
-        "name": "Event Ticket S23 2026 06",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_07",
-        "name": "Event Ticket S23 2026 07",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_07_TO_GIFT",
-        "name": "Event Ticket S23 2026 07 To Gift",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_08",
-        "name": "Event Ticket S23 2026 08",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_08_TO_GIFT",
-        "name": "Event Ticket S23 2026 08 To Gift",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_09",
-        "name": "Event Ticket S23 2026 09",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_10",
-        "name": "Event Ticket S23 2026 10",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_10_TO_GIFT",
-        "name": "Event Ticket S23 2026 10 To Gift",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_12",
-        "name": "Event Ticket S23 2026 12",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "EVENT_TICKET_S23_2026_12_TO_GIFT",
-        "name": "Event Ticket S23 2026 12 To Gift",
-        "category": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        },
-        "type": {
-            "name": "Global Event Ticket",
-            "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
         "id": "EVERGREEN_TICKET",
         "name": "Evergreen Ticket",
         "category": {
@@ -830,94 +325,6 @@
             "name": "Global Event Ticket",
             "id": "GLOBAL_EVENT_TICKET"
         }
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_GO_FEST_01",
-        "name": "Expiration Item Event Pass Point Go Fest 01"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_GO_FEST_02",
-        "name": "Expiration Item Event Pass Point Go Fest 02"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_GO_TOUR_01",
-        "name": "Expiration Item Event Pass Point Go Tour 01"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_GO_TOUR_02",
-        "name": "Expiration Item Event Pass Point Go Tour 02"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_GO_WILD_AREA_01",
-        "name": "Expiration Item Event Pass Point Go Wild Area 01"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_01",
-        "name": "Expiration Item Event Pass Point Live Ops 01"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_02",
-        "name": "Expiration Item Event Pass Point Live Ops 02"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_03",
-        "name": "Expiration Item Event Pass Point Live Ops 03"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_04",
-        "name": "Expiration Item Event Pass Point Live Ops 04"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_05",
-        "name": "Expiration Item Event Pass Point Live Ops 05"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_06",
-        "name": "Expiration Item Event Pass Point Live Ops 06"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_07",
-        "name": "Expiration Item Event Pass Point Live Ops 07"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_08",
-        "name": "Expiration Item Event Pass Point Live Ops 08"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_09",
-        "name": "Expiration Item Event Pass Point Live Ops 09"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_10",
-        "name": "Expiration Item Event Pass Point Live Ops 10"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_MONTHLY_01",
-        "name": "Expiration Item Event Pass Point Monthly 01"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_MONTHLY_02",
-        "name": "Expiration Item Event Pass Point Monthly 02"
-    },
-    {
-        "id": "EXPIRATION_ITEM_EVENT_PASS_POINT_MONTHLY_03",
-        "name": "Expiration Item Event Pass Point Monthly 03"
-    },
-    {
-        "id": "EXPIRATION_ITEM_INCUBATOR_TIMED",
-        "name": "Expiration Item Incubator Timed"
-    },
-    {
-        "id": "EXPIRATION_ITEM_LUCKY_FRIEND_APPLICATOR",
-        "name": "Expiration Item Lucky Friend Applicator"
-    },
-    {
-        "id": "EXPIRATION_ITEM_SINGLE_STAT_INCREASE",
-        "name": "Expiration Item Single Stat Increase"
-    },
-    {
-        "id": "EXPIRATION_ITEM_TRIPLE_STAT_INCREASE",
-        "name": "Expiration Item Triple Stat Increase"
     },
     {
         "id": "EXPIRATION_ITEM_WILD_BALL",
@@ -1225,26 +632,6 @@
         }
     },
     {
-        "id": "INCUBATOR_SPECIAL",
-        "name": "Incubator Special",
-        "category": {
-            "name": "Incubator",
-            "id": "INCUBATOR"
-        },
-        "type": {
-            "name": "Incubator",
-            "id": "INCUBATOR"
-        },
-        "dropTrainerLevel": 15,
-        "eggIncubinator": {
-            "distanceMultiplier": 1,
-            "type": {
-                "name": "Distance",
-                "id": "DISTANCE"
-            }
-        }
-    },
-    {
         "id": "INCUBATOR_SUPER",
         "name": "Incubator Super",
         "category": {
@@ -1259,26 +646,6 @@
         "eggIncubinator": {
             "uses": 3,
             "distanceMultiplier": 0.6666667,
-            "type": {
-                "name": "Distance",
-                "id": "DISTANCE"
-            }
-        }
-    },
-    {
-        "id": "INCUBATOR_TIMED",
-        "name": "Incubator Timed",
-        "category": {
-            "name": "Incubator",
-            "id": "INCUBATOR"
-        },
-        "type": {
-            "name": "Incubator",
-            "id": "INCUBATOR"
-        },
-        "dropTrainerLevel": 100,
-        "eggIncubinator": {
-            "distanceMultiplier": 1,
             "type": {
                 "name": "Distance",
                 "id": "DISTANCE"
@@ -1366,18 +733,6 @@
         }
     },
     {
-        "id": "LUCKY_FRIEND_APPLICATOR",
-        "name": "Lucky Friend Applicator",
-        "category": {
-            "name": "Xp Boost",
-            "id": "XP_BOOST"
-        },
-        "type": {
-            "name": "Friend Boost",
-            "id": "FRIEND_BOOST"
-        }
-    },
-    {
         "id": "MASTER_BALL",
         "name": "Master Ball",
         "category": {
@@ -1401,7 +756,7 @@
             "name": "Battle",
             "id": "BATTLE"
         },
-        "dropTrainerLevel": 12
+        "dropTrainerLevel": 99
     },
     {
         "id": "MAX_POTION",
@@ -1566,45 +921,6 @@
     {
         "id": "OTHER_EVOLUTION_STONE_A",
         "name": "Other Evolution Stone A",
-        "category": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "type": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "dropTrainerLevel": 10
-    },
-    {
-        "id": "OTHER_EVOLUTION_STONE_MAPLE_A",
-        "name": "Other Evolution Stone Maple A",
-        "category": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "type": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "dropTrainerLevel": 10
-    },
-    {
-        "id": "OTHER_EVOLUTION_STONE_MAPLE_B",
-        "name": "Other Evolution Stone Maple B",
-        "category": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "type": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "dropTrainerLevel": 10
-    },
-    {
-        "id": "OTHER_EVOLUTION_STONE_MAPLE_C",
-        "name": "Other Evolution Stone Maple C",
         "category": {
             "name": "Evolution Requirement",
             "id": "EVOLUTION_REQUIREMENT"
@@ -1815,32 +1131,6 @@
         "dropTrainerLevel": 5
     },
     {
-        "id": "RESOURCE_CROWNED_ZACIAN",
-        "name": "Resource Crowned Zacian",
-        "category": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "type": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "dropTrainerLevel": 1
-    },
-    {
-        "id": "RESOURCE_CROWNED_ZAMAZENTA",
-        "name": "Resource Crowned Zamazenta",
-        "category": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "type": {
-            "name": "Evolution Requirement",
-            "id": "EVOLUTION_REQUIREMENT"
-        },
-        "dropTrainerLevel": 1
-    },
-    {
         "id": "REVIVE",
         "name": "Revive",
         "category": {
@@ -1894,31 +1184,6 @@
             "id": "INCIDENT_TICKET"
         },
         "dropTrainerLevel": 5
-    },
-    {
-        "id": "SINGLE_STAT_INCREASE",
-        "name": "Single Stat Increase",
-        "category": {
-            "name": "Stat Increase",
-            "id": "STAT_INCREASE"
-        },
-        "type": {
-            "name": "Stat Increase",
-            "id": "STAT_INCREASE"
-        }
-    },
-    {
-        "id": "SOFT_SFIDA",
-        "name": "Soft Sfida",
-        "category": {
-            "name": "Utilites",
-            "id": "UTILITES"
-        },
-        "type": {
-            "name": "Soft Sfida",
-            "id": "SOFT_SFIDA"
-        },
-        "dropTrainerLevel": 99
     },
     {
         "id": "SPECIAL_CAMERA",
@@ -2047,18 +1312,6 @@
         "type": {
             "name": "Global Event Ticket",
             "id": "GLOBAL_EVENT_TICKET"
-        }
-    },
-    {
-        "id": "TRIPLE_STAT_INCREASE",
-        "name": "Triple Stat Increase",
-        "category": {
-            "name": "Stat Increase",
-            "id": "STAT_INCREASE"
-        },
-        "type": {
-            "name": "Stat Increase",
-            "id": "STAT_INCREASE"
         }
     },
     {
